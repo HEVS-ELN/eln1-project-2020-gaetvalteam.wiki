@@ -1,1 +1,1 @@
-2
+Ceci est la page 2.
