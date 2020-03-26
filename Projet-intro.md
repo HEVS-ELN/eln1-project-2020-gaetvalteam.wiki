@@ -1,5 +1,5 @@
 ###  1. Ecrivez une équation pour V2/V1 à partir du circuit de mesure
-
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP1.jpg)
 
 ###  2. Divisez cette expression dans une partie Amplitude et une partie Phase
 
