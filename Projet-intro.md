@@ -8,3 +8,4 @@
 ![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP3.jpg)
 
 ###  4. Ecrivez une expression pour Cpr qui utilise la phase de V2, la fréquence de V2, R1 et Rpr
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP4.jpg)
