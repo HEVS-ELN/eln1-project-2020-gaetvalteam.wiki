@@ -13,3 +13,5 @@
 ###  5. Plotez Rpr et Cpr en ronction de la fréquence avec MATLAB
 
 ###  6. Quel sont les ajustements que vous devez faire à cause de Rscope et Cscope?
+Rscope est beaucoup plus grande (environ 1MOhm) que Rpr et les 2 résistances mises en parrallèles sont équivalentes à la valeur de Rpr. Cscope est beaucoup plus petit (24pF) que Cpr qui est lui de l'ordre des nF.
+Les valeurs de Cscope et Rscope sont négligeables par rapport à celle de Rpr et Cpr. 
