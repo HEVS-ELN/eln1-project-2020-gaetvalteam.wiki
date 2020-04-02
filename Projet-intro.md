@@ -24,20 +24,20 @@ Nous avons choisis 2 fréquences, une basse est une plus élevée, pour les simu
 Après simulation sur LTSpice, la fréquence choisie entre ces 2 est celle de 1kHz.
 
 ###  8. Implémentez l'impédance de la sonde avec un R et un C dans LTSpice
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP8.PNG)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP8.Pjpg)
 
 ###  9. Choisissez une valeur de R1
 Nous avons choisis une résistance de 10kOhm.
 
 ### 10. Simulez avec un signal carré
 terre sèche, Rpr = 548200Ohm et Cpr = 0.106nF
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP10B.PNG)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetintroP10B.PNG)
 
 terre semi-mouillée, Rpr = 14680Ohm et Cpr = 8.852nF
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP10C.PNG)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetintroP10C.PNG)
 
 terre mouillée, Rpr = 1161Ohm et Cpr = 114nF
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP10A.PNG)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetintroP10A.PNG)
 
 ### 11. Faites une demande de mesure et comparez les données mesurées avec celles simulées
 
