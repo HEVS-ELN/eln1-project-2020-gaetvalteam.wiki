@@ -24,7 +24,7 @@ Nous avons choisis 2 fréquences, une basse est une plus élevée, pour les simu
 Après simulation sur LTSpice, la fréquence choisie entre ces 2 est celle de 1kHz.
 
 ###  8. Implémentez l'impédance de la sonde avec un R et un C dans LTSpice
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP8.Pjpg)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP8.jpg)
 
 ###  9. Choisissez une valeur de R1
 Nous avons choisis une résistance de 10kOhm.
