@@ -12,6 +12,19 @@
 
 ###  5. Plotez Rpr et Cpr en ronction de la fréquence avec MATLAB
 
-###  6. Quel sont les ajustements que vous devez faire à cause de Rscope et Cscope?
+###  6. Quels sont les ajustements que vous devez faire à cause de Rscope et Cscope?
 Rscope est beaucoup plus grande (environ 1MOhm) que Rpr et les 2 résistances mises en parrallèles sont équivalentes à la valeur de Rpr. Cscope est beaucoup plus petit (24pF) que Cpr qui est lui de l'ordre des nF.
 Les valeurs de Cscope et Rscope sont négligeables par rapport à celle de Rpr et Cpr. 
+
+###  7. Choisissez une fréquence de fonctionnement
+
+###  8. Implémentez l'impédance de la sonde avec un R et un C dans LTSpice
+
+###  9. Choisissez une valeur de R1
+Nous avons choisis une résistance de 10kOhm.
+
+### 10. Simulez avec un signal carré
+
+### 11. Faites une demande de mesure et comparez les données mesurées avec celles simulées
+
+### 12.Exportez les données de LTSpice et importez les dans MATLAB 
