@@ -20,6 +20,7 @@ Les valeurs de Cscope et Rscope sont négligeables par rapport à celle de Rpr e
 ###  7. Choisissez une fréquence de fonctionnement
 Nous avons choisis 2 fréquences, une basse est une plus élevée, pour les simulations sur LTSpice. ces deux fréquences sont 500Hz et 10kHz.
 ![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP7.PNG)
+
 Après simulation sur LTSpice, la fréquence choisie entre ces 2 est celle de xHz.
 
 ###  8. Implémentez l'impédance de la sonde avec un R et un C dans LTSpice
