@@ -11,7 +11,7 @@
 ![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP4.jpg)
 
 ###  5. Plotez Rpr et Cpr en ronction de la fréquence avec MATLAB
-![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP4.jpg)
+![](https://github.com/HEVS-ELN/eln1-project-2020-gaetvalteam/blob/master/MATLAB/ProjetIntroP5.jpg)
 
 ###  6. Quels sont les ajustements que vous devez faire à cause de Rscope et Cscope?
 Rscope est beaucoup plus grande (environ 1MOhm) que Rpr et les 2 résistances mises en parrallèles sont équivalentes à la valeur de Rpr. Cscope est beaucoup plus petit (24pF) que Cpr qui est lui de l'ordre des nF.
